@@ -1,0 +1,4 @@
+ShieldCN • generated SVG badges
+launch.svg  https://shieldcn.dev/badge/Play-in_browser-0f766e.svg?variant=default&mode=light&v=1
+watch.svg  https://shieldcn.dev/badge/Watch-40_sec-334155.svg?logo=lucide:film&variant=default&mode=light
+download.svg  https://shieldcn.dev/badge/Download-4.31_MB-4338ca.svg?logo=lucide:download&variant=default&mode=light
