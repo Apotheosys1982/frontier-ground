@@ -1,9 +1,9 @@
 <p align="center"><sub>BARROS SPATIAL &nbsp; / &nbsp; CAT ADVENTURE</sub></p>
 <h1 align="center">Frontier Ground</h1>
 <p align="center"><strong>A playground from a few inches above the grass.</strong></p>
-<p align="center"><a href="https://apotheosys1982.github.io/frontier-ground/"><img src="docs/badges/launch.svg" alt="Play in browser"></a> &nbsp; <a href="https://apotheosys1982.github.io/frontier-ground/watch.html"><img src="docs/badges/watch.svg" alt="Watch 40 seconds"></a> &nbsp; <a href="https://github.com/Apotheosys1982/frontier-ground/raw/refs/heads/main/docs/index.html"><img src="docs/badges/download.svg" alt="Download 4.31 MB"></a></p>
+<p align="center"><a href="https://barros-frontier-ground.netlify.app/"><img src="docs/badges/launch.svg" alt="Play in browser"></a> &nbsp; <a href="https://apotheosys1982.github.io/frontier-ground/watch.html"><img src="docs/badges/watch.svg" alt="Watch 40 seconds"></a> &nbsp; <a href="https://github.com/Apotheosys1982/frontier-ground/raw/refs/heads/main/docs/index.html"><img src="docs/badges/download.svg" alt="Download 4.31 MB"></a></p>
 
-[![Frontier Ground title screen with the hillside house](docs/cover.jpg)](https://apotheosys1982.github.io/frontier-ground/)
+[![Frontier Ground title screen with the hillside house](docs/cover.jpg)](https://barros-frontier-ground.netlify.app/)
 
 Pick a silver or orange tabby, race across the lawn and climb the tower. Follow the stairs to the roof for the long way into the pool. Give the controls a rest and watch your cat discover a ball of yarn.
 
