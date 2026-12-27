@@ -1,0 +1,30 @@
+{
+  "name": "BARROS Frontier Ground",
+  "short_name": "Frontier",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#0B513B",
+  "background_color": "#F5F7F4",
+  "icons": [
+    {
+      "src": "https://barros-frontier-ground.netlify.app/barros-192-c7723a4e3d.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://barros-frontier-ground.netlify.app/barros-512-eb2c7d008d.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://barros-frontier-ground.netlify.app/barros-512-eb2c7d008d.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
