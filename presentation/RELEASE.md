@@ -1,3 +1,9 @@
+## Harbor Racing • Manual controls
+
+[Play the release](https://barros-frontier-ground.netlify.app/) · [Check the game and deployment](../VERIFICATION.md)
+
+The downloadable game and Netlify loader now include Lakeside, Rusty, a manual three-lap course, boost, recovery and persistent rewards. The loader requests a new pair of content-addressed chunks. The application mark, manifest, preview card and launch URL remain unchanged. The [previous public distribution](https://github.com/Apotheosys1982/frontier-ground/tree/c0fca4dc2cca7e848e227e18a21e5f530ba6be8a) remains available for comparison.
+
 ## What’s new in Frontier Ground • Public presentation v1
 
 [Open Frontier Ground](https://barros-frontier-ground.netlify.app/) · [Preview the social card](files/barros-card-8443f241a5.jpg) · [Release criteria](https://github.com/Apotheosys1982/barros-surface/blob/main/PRESENTATION.md)

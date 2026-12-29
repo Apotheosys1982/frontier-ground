@@ -1,7 +1,7 @@
 <p align="center"><sub>BARROS SPATIAL &nbsp; / &nbsp; CAT ADVENTURE</sub></p>
 <h1 align="center">Frontier Ground</h1>
 <p align="center"><strong>A playground from a few inches above the grass.</strong></p>
-<p align="center"><a href="https://barros-frontier-ground.netlify.app/"><img src="docs/badges/launch.svg" alt="Play in browser"></a> &nbsp; <a href="https://apotheosys1982.github.io/frontier-ground/watch.html"><img src="docs/badges/watch.svg" alt="Watch 40 seconds"></a> &nbsp; <a href="https://github.com/Apotheosys1982/frontier-ground/raw/refs/heads/main/docs/index.html"><img src="docs/badges/download.svg" alt="Download 4.31 MB"></a></p>
+<p align="center"><a href="https://barros-frontier-ground.netlify.app/"><img src="docs/badges/launch.svg" alt="Play in browser"></a> &nbsp; <a href="https://apotheosys1982.github.io/frontier-ground/watch.html"><img src="docs/badges/watch.svg" alt="Watch 40 seconds"></a> &nbsp; <a href="https://github.com/Apotheosys1982/frontier-ground/raw/refs/heads/main/docs/index.html"><img src="docs/badges/download.svg" alt="Download 4.46 MB"></a></p>
 
 [![Frontier Ground title screen with the hillside house](docs/cover.jpg)](https://barros-frontier-ground.netlify.app/)
 
@@ -9,7 +9,27 @@ Pick a silver or orange tabby, race across the lawn and climb the tower. Follow 
 
 <table><tr><td width="33%"><img src="docs/one.jpg" alt="Playground slide"><br><sub>Playground slide</sub></td><td width="33%"><img src="docs/two.jpg" alt="Rooftop flume"><br><sub>Rooftop flume</sub></td><td width="33%"><img src="docs/three.jpg" alt="Pool landing"><br><sub>Pool landing</sub></td></tr></table>
 
-**Website update** · Share the live link for a scene preview or use Add to Home Screen to save its icon. To rebuild the Netlify edition, run `python3 build-site.py` with Python 3.10 or newer in a fresh checkout. Publish only `site-dist/`. The downloadable edition in `docs/` is unchanged.
+## Harbor Racing is live
+
+[Play Frontier Ground](https://barros-frontier-ground.netlify.app/) and choose **Play → Outings → Harbor Racing · Lakeside**. Walk down the wooden pier to Rusty, use the interaction prompt and pick **Beginner**, **Club** or **Pro**.
+
+[![An RC boat approaching the second gate with Rusty ahead on the left](docs/harbor.jpg)](https://barros-frontier-ground.netlify.app/)
+
+You steer every turn. Chase Rusty through **12 gates per lap for three laps**. Aim between the mint buoys and brake before the S-bend. A late turn can send you into rough water. The gate stays open until you cross it in the right direction.
+
+| Race action | Keyboard | On screen |
+|---|---|---|
+| Accelerate or brake | W / S or ↑ / ↓ | Gas / Brake |
+| Steer | A / D or ← / → | Left / Right |
+| Boost | Space or Shift | ⚡ Boost |
+| Return to the last gate | R | Reset +2s |
+| Pause, retry or leave | P or Esc | Pause |
+
+Save boost for a straight. Four gates refill it. If you miss a gate, circle back or take the two-second reset penalty while Rusty keeps racing.
+
+Finish first for **50 tokens** or second for **20**. Either finish unlocks the Harbor lantern. Choose **Display lantern in villa** and visit **Outings → Decorate the villa**. Records and rewards stay in this browser on this site when storage is available. The offline file and other hosts have separate saves.
+
+**Already playing?** Reload an open tab or download a fresh offline copy. Look for **Boost** and **Reset +2s** in the race HUD. [Release notes and repeatable checks for reviewers](VERIFICATION.md)
 
 ## First steps
 
@@ -27,11 +47,15 @@ The cat, house and water share a 3D scene. The third-person camera follows a cli
 
 For offline use, [download the HTML file](https://github.com/Apotheosys1982/frontier-ground/raw/refs/heads/main/docs/index.html) and open it in desktop Chrome with hardware acceleration enabled. If GitHub shows a file preview, choose **Download raw file**. No local server or package installation is needed.
 
-This showcase contains the playable build, in-engine captures and an edited walkthrough. [File checksums](SHA256SUMS) · [Third-party notices](THIRD-PARTY.txt) · [ShieldCN badges](docs/badges/sources.txt)
+This showcase contains the playable build, in-engine captures and an edited walkthrough of the original playground. The video predates Harbor Racing. [File checksums](SHA256SUMS) · [Third-party notices](THIRD-PARTY.txt) · [ShieldCN badges](docs/badges/sources.txt)
 
 ---
 
 **More from BARROS Spatial** &nbsp; [Aether Observatory — Ascendant](https://github.com/Apotheosys1982/aether-observatory) · [Solace — Arroyo](https://github.com/Apotheosys1982/solace-arroyo) · [WHITEOUT — Beyond the Ridge](https://github.com/Apotheosys1982/whiteout-beyond-the-ridge)
+
+## Release verification
+
+The public repository ships the single-file game, Netlify packaging and review tests. The modular authoring project stays private. [Rebuild and test this release](VERIFICATION.md) · [Race checks](qa/verify-race.mjs) · [Verify hosted game bytes](qa/verify-release.py)
 
 ## Public presentation
 
