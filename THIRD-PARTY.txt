@@ -19,3 +19,10 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
+
+
+Willowbank ground material
+Leafy Grass by Charlotte Baglioni, Poly Haven, CC0 1.0
+https://polyhaven.com/a/leafy_grass
+https://polyhaven.com/license
+Diffuse map at 1K, 2 m repeat.

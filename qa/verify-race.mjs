@@ -16,7 +16,7 @@ url.searchParams.set('light', 'daylight')
 const digest = createHash('sha256').update(readFileSync(offline)).digest('hex')
 assert.equal(
   digest,
-  '304f3072963c6261ffcab99f89912a51daa87b174d950a6515c0f8aaac9d7fb3',
+  '26c9f273bef1d6bfe33adf320b1564558fd27958ba8fd67f95e54922acb92143',
 )
 
 // Reference buoy coordinates, independent of the simulation at run time.

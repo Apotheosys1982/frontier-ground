@@ -1,3 +1,9 @@
+## F02 · Willowbank Cottage and Lakeside
+
+[Play](https://barros-frontier-ground.netlify.app/) · [Walkthrough and test commands](../VERIFICATION.md)
+
+The offline file and two compressed hosting chunks carry the same game. The app identity and launch address are unchanged. Reload older tabs and check Outings for My collection. The [prior manual racing build](https://github.com/Apotheosys1982/frontier-ground/tree/164e1df489c2f1a97fe0d4e14dfd6a015acfec11) remains available.
+
 ## Harbor Racing • Manual controls
 
 [Play the release](https://barros-frontier-ground.netlify.app/) · [Check the game and deployment](../VERIFICATION.md)

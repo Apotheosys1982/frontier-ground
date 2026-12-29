@@ -1,20 +1,19 @@
-# Frontier Ground · manual Harbor Racing
+# Frontier Ground · F02 · Willowbank and Harbor Racing
 
 [Play on Netlify](https://barros-frontier-ground.netlify.app/) · [GitHub Pages](https://apotheosys1982.github.io/frontier-ground/) · [Controls](README.md#harbor-racing-is-live) · [Runtime checks](qa/verify-race.mjs)
 
-![Race near the second gate](docs/harbor.jpg)
+![Forward-only input runs wide](docs/harbor.jpg)
 
 ## Identify the build
 
 | Item | Value |
 |---|---|
-| Published game | [docs/index.html](docs/index.html) · 4,459,204 bytes |
-| SHA-256 of the game | `304f3072963c6261ffcab99f89912a51daa87b174d950a6515c0f8aaac9d7fb3` |
+| Published game | [docs/index.html](docs/index.html) · 6,108,161 bytes |
+| SHA-256 of the game | `26c9f273bef1d6bfe33adf320b1564558fd27958ba8fd67f95e54922acb92143` |
 | Course | `harbor/manual-s-bend-v1` · three laps · 12 directional gates per lap |
-| Netlify deployment | [6b32f8469294677a8200d26b](https://6b32f8469294677a8200d26b--barros-frontier-ground.netlify.app/) |
-| Previous GitHub distribution | [c0fca4d](https://github.com/Apotheosys1982/frontier-ground/tree/c0fca4dc2cca7e848e227e18a21e5f530ba6be8a) · 4,310,756 bytes |
+| Previous public release | [164e1df](https://github.com/Apotheosys1982/frontier-ground/tree/164e1df489c2f1a97fe0d4e14dfd6a015acfec11) · 4,459,204 bytes |
 
-The previous public distribution predates Lakeside. This export includes the lake, pier, rival, Outings menu and manual RC course. The older assisted time category is separate from the new manual records. The existing 40-second video covers the original playground. The image above is a capture of this racing build.
+F02 adds the walkable Willowbank spur, furnished cottage, revised terrain, pier supports, water response and persistent room inventory. The manual race keeps the previous course and saved times. The original 40-second playground video predates this work.
 
 ## Reproduce the release
 
@@ -39,6 +38,9 @@ npm install --no-save --no-package-lock --ignore-scripts playwright-core@1.65.2
 node qa/verify-race.mjs offline
 node qa/verify-race.mjs live
 node qa/verify-race.mjs pages
+node qa/verify-cottage.mjs offline
+node qa/verify-cottage.mjs live
+node qa/verify-cottage.mjs pages
 ```
 
 Each command exits nonzero on an assertion failure. Record the target, browser version, console output and any timeout. The test reads the public WorldShell snapshot and sends keyboard or touch events. Only the test driver knows how to steer toward the course coordinates. It lives outside both playable builds. A slow machine can cause this real-time driver to miss a gate.
@@ -50,7 +52,21 @@ Each command exits nonzero on an assertion failure. Record the target, browser v
 | Retry with steering | The test sends left and right inputs, uses boost and finishes with 36 accepted crossings. |
 | Save and reload | Seed 50 tokens and an old 33.69-second result in the disposable context. Win, display the lantern twice, exit and reload. Expect 100 tokens, one placed lantern, the old time and a separate manual best. |
 
-**Publication checks** · Chrome 159.0.8154.113 passed the desktop and touch cases on the offline file and live Netlify site. The automated races finished in 51.11 s offline and 53.98 s live. These are race-clock results. They provide no frame-rate or hardware qualification. Netlify payload comparison, the Surface v0.1.0 presentation checks and five negative controls passed. Physical phone behavior remains unverified.
+## Review the connected route
+
+[The cottage test](qa/verify-cottage.mjs) selects first person and uses keyboard movement and camera drags from spawn without fast travel. A new player must see a locked lantern. Place a vase, reload, verify exactly one saved instance, walk back inside, move it and put it away. The race test above and this test use different clean profiles.
+
+For the full loop, follow the Lakeside signs from spawn, pass Willowbank and walk to Rusty. Race, return to the pier, walk back to the cottage and open the collection indoors. Place the newly earned lantern at Window and reload the same URL. Check that the lamp remains and the award has not been duplicated.
+
+![Lantern restored next to the window](docs/lantern.jpg)
+
+## Measured scope
+
+An automated local keyboard run crossed all 36 gates, used three boosts and finished first in 53.91 game seconds. It restored the avatar and camera at the pier and verified lantern placement, reload, movement and removal. Holding forward alone left the route after the first gate.
+
+Short local Chrome 159 tests at 1100 × 690 Balanced daylight on Apple A18 Pro gave about 60 FPS on both versions. A separate capture-free 47-second race sample per build measured 59.896 FPS on F02 and 59.960 on the prior release. Both had a 16.8 ms P99. End-of-segment JS heap was 154.0 versus 107.7 MiB. This does not establish sustained thermal performance or physical iPhone support.
+
+The game uses its existing static batching for the cottage. Four fixed-frame comparisons with batching disabled changed 42–175 RGB pixels per 960 × 600 frame. Exact visual equivalence failed. The separate G08 path requires a dedicated target and did not activate. Flight edge coverage, all-mode progression, unrestricted furniture placement and hardware mobile testing remain open.
 
 ## Manual spot checks
 

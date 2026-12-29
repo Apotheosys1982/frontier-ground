@@ -1,7 +1,7 @@
 <p align="center"><sub>BARROS SPATIAL &nbsp; / &nbsp; CAT ADVENTURE</sub></p>
 <h1 align="center">Frontier Ground</h1>
 <p align="center"><strong>A playground from a few inches above the grass.</strong></p>
-<p align="center"><a href="https://barros-frontier-ground.netlify.app/"><img src="docs/badges/launch.svg" alt="Play in browser"></a> &nbsp; <a href="https://apotheosys1982.github.io/frontier-ground/watch.html"><img src="docs/badges/watch.svg" alt="Watch 40 seconds"></a> &nbsp; <a href="https://github.com/Apotheosys1982/frontier-ground/raw/refs/heads/main/docs/index.html"><img src="docs/badges/download.svg" alt="Download 4.46 MB"></a></p>
+<p align="center"><a href="https://barros-frontier-ground.netlify.app/"><img src="docs/badges/launch.svg" alt="Play in browser"></a> &nbsp; <a href="https://apotheosys1982.github.io/frontier-ground/watch.html"><img src="docs/badges/watch.svg" alt="Watch 40 seconds"></a> &nbsp; <a href="https://github.com/Apotheosys1982/frontier-ground/raw/refs/heads/main/docs/index.html"><img src="docs/badges/download.svg" alt="Download 6.11 MB"></a></p>
 
 [![Frontier Ground title screen with the hillside house](docs/cover.jpg)](https://barros-frontier-ground.netlify.app/)
 
@@ -9,11 +9,23 @@ Pick a silver or orange tabby, race across the lawn and climb the tower. Follow 
 
 <table><tr><td width="33%"><img src="docs/one.jpg" alt="Playground slide"><br><sub>Playground slide</sub></td><td width="33%"><img src="docs/two.jpg" alt="Rooftop flume"><br><sub>Rooftop flume</sub></td><td width="33%"><img src="docs/three.jpg" alt="Pool landing"><br><sub>Pool landing</sub></td></tr></table>
 
+## Willowbank Cottage and the Lakeside trail · F02
+
+![The trail from the playground past Willowbank Cottage](docs/willowbank.jpg)
+
+Choose **Play** and look to the right of the starting lawn for the Lakeside signs. Walk down the gold trail and take the side path to the green-roofed cottage. Approach the sliding doors straight on. Continue down the main trail to meet Rusty at the pier.
+
+Inside the cottage, press **E** to furnish the room. Choose a floor pillow, clay vase or rubber fig, pick **Window**, **Hearth** or **Bedside**, then choose **Place here**. Select the item again to move it or put it away. Finish a Harbor race to unlock the lantern.
+
+![The Harbor lantern by the window after a reload](docs/lantern.jpg)
+
+Open **Outings → My collection** to check what you own. Placement is limited to three spots. Keep using the same browser profile and address to retain local progress. The offline game, GitHub Pages and Netlify each use separate storage.
+
 ## Harbor Racing is live
 
 [Play Frontier Ground](https://barros-frontier-ground.netlify.app/) and choose **Play → Outings → Harbor Racing · Lakeside**. Walk down the wooden pier to Rusty, use the interaction prompt and pick **Beginner**, **Club** or **Pro**.
 
-[![An RC boat approaching the second gate with Rusty ahead on the left](docs/harbor.jpg)](https://barros-frontier-ground.netlify.app/)
+[![Missing a turn under throttle during Harbor Racing](docs/harbor.jpg)](https://barros-frontier-ground.netlify.app/)
 
 You steer every turn. Chase Rusty through **12 gates per lap for three laps**. Aim between the mint buoys and brake before the S-bend. A late turn can send you into rough water. The gate stays open until you cross it in the right direction.
 
@@ -29,7 +41,7 @@ Save boost for a straight. Four gates refill it. If you miss a gate, circle back
 
 Finish first for **50 tokens** or second for **20**. Either finish unlocks the Harbor lantern. Choose **Display lantern in villa** and visit **Outings → Decorate the villa**. Records and rewards stay in this browser on this site when storage is available. The offline file and other hosts have separate saves.
 
-**Already playing?** Reload an open tab or download a fresh offline copy. Look for **Boost** and **Reset +2s** in the race HUD. [Release notes and repeatable checks for reviewers](VERIFICATION.md)
+**Already playing?** Reload an open tab or download a fresh offline copy. Look for **My collection** in Outings to identify F02. [Release notes and repeatable checks for reviewers](VERIFICATION.md)
 
 ## First steps
 
